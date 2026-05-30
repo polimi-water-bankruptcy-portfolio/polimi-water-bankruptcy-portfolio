@@ -1,0 +1,7 @@
+# Optional dependencies for future extended modelling notebooks.
+# The current demo_water_bankruptcy.py script uses only the Python standard library.
+numpy
+pandas
+matplotlib
+scipy
+networkx

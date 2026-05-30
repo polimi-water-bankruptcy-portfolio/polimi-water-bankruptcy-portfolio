@@ -1,0 +1,16 @@
+OPEN THIS FIRST
+
+This is the public-safe GitHub/GitLab portfolio package for the Politecnico di Milano PhD application on Water Bankruptcy and Africa's Energy Transition.
+
+To view offline:
+1. Extract the full ZIP folder.
+2. Open index.html.
+3. If styling does not load, run:
+   python -m http.server 8000
+4. Then open:
+   http://localhost:8000
+
+Important:
+- Do not upload the ZIP file itself to GitHub/GitLab.
+- Upload the extracted contents.
+- This public-safe version does not include private CVs, application letters, certificates, transcripts, passport scans, or referee contact details.
